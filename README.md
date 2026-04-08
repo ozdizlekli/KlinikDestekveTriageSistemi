@@ -45,19 +45,21 @@ npm install
 ```bash
 npm run dev
 ```
-*Bu komutu çalıştırdıktan sonra terminalde verilen bağlantıya tıklayarak uygulamayı tarayıcınızda görüntüleyebilirsiniz.
+* Bu komutu çalıştırdıktan sonra terminalde verilen bağlantıya tıklayarak uygulamayı tarayıcınızda görüntüleyebilirsiniz.
 
 **4. Üretime Hazırlama (Build)**
-*Projeyi canlıya almak için optimize edilmiş dosyaları oluşturmak isterseniz:
+* Projeyi canlıya almak için optimize edilmiş dosyaları oluşturmak isterseniz:
 
 ```bash
 npm run build
 ```
-##Proje Mimari Dokümantasyonu
-*Sistemin triaj algoritmaları, kullanım senaryoları ve sistem tasarımı hakkında daha detaylı bilgi için repoda yer alan CheXAssistson.pdf dokümanını inceleyebilirsiniz. Bu doküman, uygulamanın klinik süreçlere nasıl entegre edilebileceği konusunda kapsamlı bilgiler içermektedir.
 
-##İlgili Projeler
-*Bu arayüzün gücünü aldığı yapay zeka modelinin eğitim süreçleri ve kodları için https://github.com/ozdizlekli/akcigerteshis adresini ziyaret edebilirsiniz.
 
-##Katkıda Bulunma
-*Bu proje açık kaynaklıdır. Geliştirme önerileriniz veya karşılaştığınız hatalar için "Issue" açabilir ya da "Pull Request" gönderebilirsiniz.
+## Proje Mimari Dokümantasyonu
+* Sistemin triaj algoritmaları, kullanım senaryoları ve sistem tasarımı hakkında daha detaylı bilgi için repoda yer alan CheXAssistson.pdf dokümanını inceleyebilirsiniz. Bu doküman, uygulamanın klinik süreçlere nasıl entegre edilebileceği konusunda kapsamlı bilgiler içermektedir.
+
+## İlgili Projeler
+* Bu arayüzün gücünü aldığı yapay zeka modelinin eğitim süreçleri ve kodları için https://github.com/ozdizlekli/akcigerteshis adresini ziyaret edebilirsiniz.
+
+## Katkıda Bulunma
+* Bu proje açık kaynaklıdır. Geliştirme önerileriniz veya karşılaştığınız hatalar için "Issue" açabilir ya da "Pull Request" gönderebilirsiniz.
