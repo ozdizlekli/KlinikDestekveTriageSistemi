@@ -3,7 +3,8 @@
 </p>
 
 <h1 align="center">
-  <img src="docs/Ekran%20Resmi%202026-12-18%2020.09.04.png" width="34" align="center" alt="CheXAssist İkon" /> CheXAssist: Klinik Destek ve Triaj Sistemi
+  <img src="docs/Ekran%20Resmi%202026-12-18%2020.09.04.png" width="48" align="absmiddle" alt="CheXAssist"/>
+  CheXAssist: Klinik Destek ve Triaj Sistemi
 </h1>
 
 <p align="center">
@@ -11,25 +12,25 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=61DAFB&labelColor=0f172a" alt="React 18" />
-  <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=3178C6&labelColor=0f172a" alt="TypeScript 5" />
-  <img src="https://img.shields.io/badge/Vite-6-646CFF?style=flat-square&logo=vite&logoColor=646CFF&labelColor=0f172a" alt="Vite 6" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=06B6D4&labelColor=0f172a" alt="Tailwind CSS v4" />
-  <img src="https://img.shields.io/badge/TensorFlow.js-4.22-FF6F00?style=flat-square&logo=tensorflow&logoColor=FF6F00&labelColor=0f172a" alt="TensorFlow.js" />
-  <img src="https://img.shields.io/badge/Supabase-Edge_Functions-3ECF8E?style=flat-square&logo=supabase&logoColor=3ECF8E&labelColor=0f172a" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Keras-DenseNet121-D00000?style=flat-square&logo=keras&logoColor=D00000&labelColor=0f172a" alt="Keras DenseNet121" />
-  <img src="https://img.shields.io/badge/Python-3.11-3776AB?style=flat-square&logo=python&logoColor=3776AB&labelColor=0f172a" alt="Python 3.11" />
+  <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-18-0f172a?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/></a>
+  <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-5-0f172a?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript"/></a>
+  <a href="https://vitejs.dev/"><img src="https://img.shields.io/badge/Vite-6-0f172a?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite"/></a>
+  <a href="https://tailwindcss.com/"><img src="https://img.shields.io/badge/Tailwind_CSS-v4-0f172a?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS"/></a>
+  <a href="https://www.tensorflow.org/js"><img src="https://img.shields.io/badge/TensorFlow.js-4.22-0f172a?style=flat-square&logo=tensorflow&logoColor=FF6F00" alt="TensorFlow.js"/></a>
+  <a href="https://supabase.com/"><img src="https://img.shields.io/badge/Supabase-Edge_Functions-0f172a?style=flat-square&logo=supabase&logoColor=3ECF8E" alt="Supabase"/></a>
+  <a href="https://keras.io/"><img src="https://img.shields.io/badge/Keras-DenseNet121-0f172a?style=flat-square&logo=keras&logoColor=D00000" alt="Keras"/></a>
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.11-0f172a?style=flat-square&logo=python&logoColor=3776AB" alt="Python"/></a>
 </p>
 
 <p align="center">
-  <a href="#-özellikler">Özellikler</a> •
-  <a href="#-ekranlar">Ekranlar</a> •
-  <a href="#-yapay-zekâ-modeli-aegis-x">Model</a> •
-  <a href="#-mimari">Mimari</a> •
-  <a href="#-kurulum-ve-çalıştırma">Kurulum</a>
+  <a href="#özellikler">Özellikler</a> •
+  <a href="#ekranlar">Ekranlar</a> •
+  <a href="#yapay-zekâ-modeli-aegis-x">Model</a> •
+  <a href="#mimari">Mimari</a> •
+  <a href="#kurulum-ve-çalıştırma">Kurulum</a>
 </p>
 
-> <img src="docs/Ekran%20Resmi%202026-12-18%2020.10.20.png" width="18" align="center" alt="Uyarı" /> **Yasal uyarı:** CheXAssist bir **karar destek aracıdır**, tanı koymaz. Üretilen risk seviyeleri klinik olarak doğrulanmamıştır ve doktorun değerlendirmesinin yerine geçmez. Gerçek hasta verisiyle kullanılmamalıdır.
+> <img src="docs/Ekran%20Resmi%202026-12-18%2020.10.20.png" width="32" align="absmiddle" alt="Uyarı"/> **Yasal uyarı:** CheXAssist bir **karar destek aracıdır**, tanı koymaz. Üretilen risk seviyeleri klinik olarak doğrulanmamıştır ve doktorun değerlendirmesinin yerine geçmez. Gerçek hasta verisiyle kullanılmamalıdır.
 
 ---
 
@@ -37,21 +38,25 @@
 
 Acil servislerde ve yoğun radyoloji kuyruklarında en kritik sorun, **hangi görüntüye önce bakılacağıdır**. CheXAssist her yüklenen röntgeni anında analiz eder, olası patolojilere olasılık verir ve vakaları aciliyet sırasına dizer. Böylece doktor, en riskli hastayı listenin tepesinde görür.
 
+<p align="center">
+  <img src="docs/Ekran%20Resmi%202026-12-18%2020.09.41.png" width="56" alt="Süs"/>
+</p>
+
 ---
 
-## <img src="docs/Ekran%20Resmi%202026-12-18%2020.09.41.png" width="24" align="center" alt="Özellikler" /> Özellikler
+## <img src="docs/Ekran%20Resmi%202026-12-18%2020.09.41.png" width="40" align="absmiddle" alt="Özellikler"/> Özellikler
 
 | | Özellik | Açıklama |
 |:---:|---|---|
-| <img src="docs/Ekran%20Resmi%202026-12-18%2020.09.12.png" width="24" align="center" alt="Yapay Zekâ" /> | **Tarayıcıda yapay zekâ analizi** | Model TensorFlow.js ile kullanıcının tarayıcısında çalışır; görüntü analiz için bir yapay zekâ sunucusuna gönderilmez. |
-| <img src="docs/Ekran%20Resmi%202026-12-18%2020.09.16.png" width="24" align="center" alt="Triaj" /> | **Otomatik triaj** | Vakalar `yüksek → orta → düşük → bilinmiyor` sırasına, aynı seviyede ise yeniden eskiye göre dizilir. |
-| <img src="docs/Ekran%20Resmi%202026-12-18%2020.09.33.png" width="24" align="center" alt="Doktor Kararı" /> | **Doktor karar arayüzü** | Doktor röntgeni, 14 patolojinin olasılıklarını ve risk seviyesini görür; nihai kararı ve notunu kaydeder. |
+| <img src="docs/Ekran%20Resmi%202026-12-18%2020.09.12.png" width="36" alt="Yapay Zeka"/> | **Tarayıcıda yapay zekâ analizi** | Model TensorFlow.js ile kullanıcının tarayıcısında çalışır; görüntü analiz için bir yapay zekâ sunucusuna gönderilmez. |
+| <img src="docs/Ekran%20Resmi%202026-12-18%2020.09.16.png" width="36" alt="Triaj"/> | **Otomatik triaj** | Vakalar `yüksek → orta → düşük → bilinmiyor` sırasına, aynı seviyede ise yeniden eskiye göre dizilir. |
+| <img src="docs/Ekran%20Resmi%202026-12-18%2020.09.33.png" width="36" alt="Doktor Kararı"/> | **Doktor karar arayüzü** | Doktor röntgeni, 14 patolojinin olasılıklarını ve risk seviyesini görür; nihai kararı ve notunu kaydeder. |
 | 👥 | **Hasta ve vaka yönetimi** | Hasta kaydı, hasta bazlı vaka geçmişi, ad veya TC kimlik ile arama. |
-| <img src="docs/Ekran%20Resmi%202026-12-18%2020.09.47.png" width="24" align="center" alt="Dashboard" /> | **Dashboard** | Bekleyen, incelenen ve yüksek riskli vaka sayıları tek ekranda. |
-| <img src="docs/Ekran%20Resmi%202026-12-18%2020.09.53.png" width="24" align="center" alt="Kimlik Doğrulama" /> | **Kimlik doğrulama** | Supabase Auth ile doktor kaydı ve girişi; tüm API uçları token ile korunur. |
-| <img src="docs/Ekran%20Resmi%202026-12-18%2020.09.58.png" width="24" align="center" alt="Güvenli Depolama" /> | **Güvenli depolama** | Röntgenler özel (private) bir bucket'ta tutulur, görüntülere süreli imzalı bağlantıyla erişilir. |
+| <img src="docs/Ekran%20Resmi%202026-12-18%2020.09.47.png" width="36" alt="Dashboard"/> | **Dashboard** | Bekleyen, incelenen ve yüksek riskli vaka sayıları tek ekranda. |
+| <img src="docs/Ekran%20Resmi%202026-12-18%2020.09.53.png" width="36" alt="Güvenlik"/> | **Kimlik doğrulama** | Supabase Auth ile doktor kaydı ve girişi; tüm API uçları token ile korunur. |
+| <img src="docs/Ekran%20Resmi%202026-12-18%2020.09.58.png" width="36" alt="Depolama"/> | **Güvenli depolama** | Röntgenler özel (private) bir bucket'ta tutulur, görüntülere süreli imzalı bağlantıyla erişilir. |
 
-### <img src="docs/Ekran%20Resmi%202026-12-18%2020.10.03.png" width="24" align="center" alt="Ekranlar" /> Ekranlar
+### <img src="docs/Ekran%20Resmi%202026-12-18%2020.10.03.png" width="36" align="absmiddle" alt="Ekranlar"/> Ekranlar
 
 > Tüm ekran görüntüleri örnek (test) verilerle alınmıştır. Büyütmek için görsellere tıklayabilirsiniz.
 
@@ -126,6 +131,10 @@ Acil servislerde ve yoğun radyoloji kuyruklarında en kritik sorun, **hangi gö
   </tr>
 </table>
 
+<p align="center">
+  <img src="docs/Ekran%20Resmi%202026-12-18%2020.09.16.png" width="56" alt="Süs"/>
+</p>
+
 ---
 
 ## 🔁 Nasıl Çalışır?
@@ -148,7 +157,7 @@ flowchart LR
 
 ---
 
-## <img src="docs/Ekran%20Resmi%202026-12-18%2020.09.16.png" width="24" align="center" alt="Triaj Mantığı" /> Triaj Mantığı
+## <img src="docs/Ekran%20Resmi%202026-12-18%2020.09.16.png" width="40" align="absmiddle" alt="Triaj Mantığı"/> Triaj Mantığı
 
 Risk seviyesi, modelin **en yüksek olasılık verdiği patolojinin** skoruna göre belirlenir:
 
@@ -161,24 +170,28 @@ Risk seviyesi, modelin **en yüksek olasılık verdiği patolojinin** skoruna g�
 
 Eşikler `src/utils/model.ts` ve `src/supabase/functions/server/index.tsx` içinde tanımlıdır.
 
+<p align="center">
+  <img src="docs/Ekran%20Resmi%202026-12-18%2020.09.12.png" width="56" alt="Süs"/>
+</p>
+
 ---
 
-## <img src="docs/Ekran%20Resmi%202026-12-18%2020.09.12.png" width="24" align="center" alt="Yapay Zekâ Modeli" /> Yapay Zekâ Modeli (Aegis-X)
+## <img src="docs/Ekran%20Resmi%202026-12-18%2020.09.12.png" width="40" align="absmiddle" alt="Yapay Zeka Modeli"/> Yapay Zekâ Modeli (Aegis-X)
 
-* **Mimari:** DenseNet121 tabanlı çok etiketli (multi-label) sınıflandırıcı (`GlobalAveragePooling2D` → `Dropout(0.2)` → `Dense(14, activation='sigmoid')`, başlıkta `14.350` eğitilebilir parametre)
-* **Format:** TensorFlow.js `layers-model` (`public/tfjs_model/`, `model.json` + 7 ağırlık dosyası; `Keras v3.11.3` → `TF.js Converter v4.22.0`)
-* **Giriş:** `224 × 224 × 3` (RGB, `float32`), piksel değerleri min–max (`/255`) ile `[0, 1]` aralığına normalize
-* **Çıkış:** 14 patoloji için bağımsız `sigmoid` olasılığı
+- **Mimari:** DenseNet121 tabanlı çok etiketli (multi-label) sınıflandırıcı (`GlobalAveragePooling2D` → `Dropout(0.2)` → `Dense(14, activation='sigmoid')`, başlıkta `14.350` eğitilebilir parametre)
+- **Format:** TensorFlow.js `layers-model` (`public/tfjs_model/`, `model.json` + 7 ağırlık dosyası; `Keras v3.11.3` → `TF.js Converter v4.22.0`)
+- **Giriş:** `224 × 224 × 3` (RGB, `float32`), piksel değerleri min–max (`/255`) ile `[0, 1]` aralığına normalize
+- **Çıkış:** 14 patoloji için bağımsız `sigmoid` olasılığı
 
 **Tespit edilen patolojiler:** Atelectasis, Cardiomegaly, Effusion, Infiltration, Mass, Nodule, Pneumonia, Pneumothorax, Consolidation, Edema, Emphysema, Fibrosis, Pleural Thickening, Hernia
 
 ### Veri Seti ve Eğitim Özeti
 
-* **Veri seti:** **NIH ChestX-ray14** veri setinden filtrelenmiş **54.999** göğüs röntgeni
-* **Bölünme:** `43.999` eğitim / `5.500` doğrulama / `5.500` test
-* **Sınıf ağırlıkları:** Dengesiz dağılıma karşı ters frekanslı ağırlıklı ikili çapraz entropi ($W_c = \frac{N_{\text{toplam}}}{14 \times N_c}$; ör. *Hernia*: `12.42`, *Infiltration*: `0.43`)
-* **Hiperparametre optimizasyonu (Genetik Algoritma):** 5 nesil (`N = 10` aday, turnuva seçimi $k=3$, uniform crossover $\alpha=0.5$, mutasyon $P_m=0.25$); en iyi aday **`Adam`**, **`lr = 0.01836`**, **`batch = 8`** ile **0.7589** doğrulama AUC değerine ulaştı
-* **Fine-tuning:** DenseNet121 omurgası tamamen açıldı (`unfreeze`), `15` epoch, başlangıç öğrenme oranı $1 \times 10^{-5}$ ve `ReduceLROnPlateau`
+- **Veri seti:** **NIH ChestX-ray14** veri setinden filtrelenmiş **54.999** göğüs röntgeni
+- **Bölünme:** `43.999` eğitim / `5.500` doğrulama / `5.500` test
+- **Sınıf ağırlıkları:** Dengesiz dağılıma karşı ters frekanslı ağırlıklı ikili çapraz entropi ($W_c = \frac{N_{\text{toplam}}}{14 \times N_c}$; ör. *Hernia*: `12.42`, *Infiltration*: `0.43`)
+- **Hiperparametre optimizasyonu (Genetik Algoritma):** 5 nesil (`N = 10` aday, turnuva seçimi $k=3$, uniform crossover $\alpha=0.5$, mutasyon $P_m=0.25$); en iyi aday **`Adam`**, **`lr = 0.01836`**, **`batch = 8`** ile **0.7589** doğrulama AUC değerine ulaştı
+- **Fine-tuning:** DenseNet121 omurgası tamamen açıldı (`unfreeze`), `15` epoch, başlangıç öğrenme oranı $1 \times 10^{-5}$ ve `ReduceLROnPlateau`
 
 ### Başarım Metrikleri ve Ablasyon Çalışması
 
@@ -189,30 +202,35 @@ Eşikler `src/utils/model.ts` ve `src/supabase/functions/server/index.tsx` için
 | Aegis-X (Base) | GA Optimizasyonu (`Adam`, `lr=0.01836`, `batch=8`) | Açık | 0.7310 |
 | **Aegis-X (Fine-Tuned)** | **GA + Micro-LR ($1 \times 10^{-5}$)** | **Açık** | **0.7899** |
 
-* **Final Test AUC:** `0.7899` (baseline modele göre **`+0.1779`** artış)
-* **Binary Accuracy:** `%95.12` | **Test Loss:** `0.1678` | **Çıkarım süresi:** `~30 ms / görüntü` (RTX 4060 Ti)
-* **Açıklanabilirlik:** Çalışma kapsamında **Grad-CAM** ısı haritalarıyla *Infiltration* ve *Cardiomegaly* odak bölgeleri incelenmiştir.
+- **Final Test AUC:** `0.7899` (baseline modele göre **`+0.1779`** artış)
+- **Binary Accuracy:** `%95.12` | **Test Loss:** `0.1678` | **Çıkarım süresi:** `~30 ms / görüntü` (RTX 4060 Ti)
+- **Açıklanabilirlik:** Çalışma kapsamında **Grad-CAM** ısı haritalarıyla *Infiltration* ve *Cardiomegaly* odak bölgeleri incelenmiştir.
 
-Modelin eğitim süreci, kodları ve değerlendirme sonuçları ayrı bir repoda tutulmaktadır: [**akcigerteshis**](https://github.com/ozdizlekli/akcigerteshis)
+Modelin eğitim süreci, kodları ve değerlendirme sonuçları ayrı bir repoda tutulmaktadır: **[akcigerteshis](https://github.com/ozdizlekli/akcigerteshis)**
+
+<p align="center">
+  <img src="docs/Ekran%20Resmi%202026-12-18%2020.10.10.png" width="56" alt="Süs"/>
+</p>
 
 ---
 
-## <img src="docs/Ekran%20Resmi%202026-12-18%2020.10.10.png" width="24" align="center" alt="Mimari" /> Mimari
+## <img src="docs/Ekran%20Resmi%202026-12-18%2020.10.10.png" width="40" align="absmiddle" alt="Mimari"/> Mimari
 
-```text
+```
 ┌───────────────────────────────┐        ┌──────────────────────────────────┐
 │  Tarayıcı (React + Vite)      │        │  Supabase                        │
 │                               │  HTTPS │                                  │
 │  • Arayüz (Radix UI/Tailwind) │───────▶│  • Auth (doktor girişi)          │
 │  • TensorFlow.js analizi      │        │  • Edge Function (Hono / Deno)   │
 │  • Model: /public/tfjs_model  │◀───────│  • Storage (private röntgen      │
-│                               │        │    bucket'ı)                     │
-└───────────────────────────────┘        │  • KV Store (hasta, vaka kaydı)  │
+└───────────────────────────────┘        │    bucket'ı)                     │
+                                         │  • KV Store (hasta, vaka kaydı)  │
                                          └──────────────────────────────────┘
 ```
 
 <details>
-<summary><b>API Uçları (görmek için tıklayın)</b></summary>
+<summary><b>API Uçlarını Göster</b></summary>
+<br/>
 
 Tüm uçlar `…/functions/v1/make-server-1a3e0afb` altındadır ve `Authorization: Bearer <token>` ister (kayıt ucu hariç).
 
@@ -242,9 +260,13 @@ Tüm uçlar `…/functions/v1/make-server-1a3e0afb` altındadır ve `Authorizati
 | Backend | Supabase Edge Functions (Deno + Hono) |
 | Veri | Supabase Auth, Storage ve KV Store |
 
+<p align="center">
+  <img src="docs/Ekran%20Resmi%202026-12-18%2020.10.15.png" width="56" alt="Süs"/>
+</p>
+
 ---
 
-## <img src="docs/Ekran%20Resmi%202026-12-18%2020.10.15.png" width="24" align="center" alt="Kurulum" /> Kurulum ve Çalıştırma
+## <img src="docs/Ekran%20Resmi%202026-12-18%2020.10.15.png" width="40" align="absmiddle" alt="Kurulum"/> Kurulum ve Çalıştırma
 
 **Gereksinim:** Node.js 18 veya üzeri
 
@@ -274,7 +296,7 @@ Repo, geliştirme için bir Supabase projesine bağlıdır (`src/utils/supabase/
 3. `src/supabase/functions/server/` altındaki Edge Function'ı projenize yayınlayın (`SUPABASE_URL` ve `SUPABASE_SERVICE_ROLE_KEY` ortam değişkenleri Supabase tarafından sağlanır).
 4. Fonksiyon, ilk çalıştırmada özel röntgen bucket'ını otomatik oluşturur.
 
-> <img src="docs/Ekran%20Resmi%202026-12-18%2020.09.53.png" width="18" align="center" alt="Güvenlik" /> `SUPABASE_SERVICE_ROLE_KEY` değerini asla istemci koduna veya repoya koymayın. Yalnızca `anon` anahtarı tarayıcıda kullanılabilir.
+> <img src="docs/Ekran%20Resmi%202026-12-18%2020.09.53.png" width="28" align="absmiddle" alt="Güvenlik"/> `SUPABASE_SERVICE_ROLE_KEY` değerini asla istemci koduna veya repoya koymayın. Yalnızca `anon` anahtarı tarayıcıda kullanılabilir.
 
 ### Kendi modelinizi bağlama
 
@@ -287,14 +309,11 @@ tensorflowjs_converter --input_format=keras your_model.keras ./public/tfjs_model
 
 Modelin girişi `224×224×3`, çıkışı 14 olasılık olmalı ve etiket sırası `src/utils/model.ts` içindeki `PATHOLOGY_LABELS` ile aynı olmalıdır. Ayrıntılar için `src/KERAS_MODEL_SETUP.md`.
 
----
-
-## <img src="docs/Ekran%20Resmi%202026-12-18%2020.09.58.png" width="24" align="center" alt="Proje Yapısı" /> Proje Yapısı
-
 <details>
-<summary><b>Klasör ağacını görmek için tıklayın</b></summary>
+<summary><b>📁 Proje Yapısını Göster</b></summary>
+<br/>
 
-```text
+```
 KlinikDestekveTriageSistemi/
 ├── docs/
 │   ├── banner.jpeg               # Kapak görseli
@@ -320,16 +339,20 @@ KlinikDestekveTriageSistemi/
 
 </details>
 
+<p align="center">
+  <img src="docs/Ekran%20Resmi%202026-12-18%2020.10.20.png" width="56" alt="Süs"/>
+</p>
+
 ---
 
-## <img src="docs/Ekran%20Resmi%202026-12-18%2020.10.20.png" width="24" align="center" alt="Sınırlamalar" /> Sınırlamalar
+## <img src="docs/Ekran%20Resmi%202026-12-18%2020.10.20.png" width="40" align="absmiddle" alt="Sınırlamalar"/> Sınırlamalar
 
 Bu proje bir prototiptir. Bilinen sınırlar:
 
-* **Klinik doğrulama yok.** Model ve risk eşikleri gerçek klinik verilerle doğrulanmamıştır.
-* **Risk hesabı tek skora dayanır.** Seviye, patolojinin türüne bakmadan yalnızca en yüksek olasılıktan belirlenir. Örneğin yüksek skorlu bir "Hernia" ile yüksek skorlu bir "Pneumothorax" aynı risk seviyesini alır. Patolojiye özel ağırlıklandırma gelecek çalışmadır.
-* **Kişisel veri.** Hasta kaydı TC kimlik numarası içerir. Gerçek hasta verisi KVKK kapsamındadır, bu uygulamada **yalnızca örnek veri** kullanın.
-* **Rol yönetimi yok.** Her kayıtlı kullanıcı doktor olarak kabul edilir.
+- **Klinik doğrulama yok.** Model ve risk eşikleri gerçek klinik verilerle doğrulanmamıştır.
+- **Risk hesabı tek skora dayanır.** Seviye, patolojinin türüne bakmadan yalnızca en yüksek olasılıktan belirlenir. Örneğin yüksek skorlu bir "Hernia" ile yüksek skorlu bir "Pneumothorax" aynı risk seviyesini alır. Patolojiye özel ağırlıklandırma gelecek çalışmadır.
+- **Kişisel veri.** Hasta kaydı TC kimlik numarası içerir. Gerçek hasta verisi KVKK kapsamındadır, bu uygulamada **yalnızca örnek veri** kullanın.
+- **Rol yönetimi yok.** Her kayıtlı kullanıcı doktor olarak kabul edilir.
 
 ---
 
@@ -345,5 +368,13 @@ Bu proje bir prototiptir. Bilinen sınırlar:
 
 ## 🔗 İlgili Projeler ve Katkıda Bulunma
 
-* <img src="docs/Ekran%20Resmi%202026-12-18%2020.09.12.png" width="18" align="center" alt="Model" /> **Model eğitimi (Aegis-X):** [akcigerteshis](https://github.com/ozdizlekli/akcigerteshis)
-* 🤝 **Katkıda bulunma:** Proje açık kaynaklıdır. Önerileriniz ve hata bildirimleriniz için *Issue* açabilir veya *Pull Request* gönderebilirsiniz.
+- <img src="docs/Ekran%20Resmi%202026-12-18%2020.09.12.png" width="28" align="absmiddle" alt="Model"/> **Model eğitimi (Aegis-X):** [akcigerteshis](https://github.com/ozdizlekli/akcigerteshis)
+- 🤝 **Katkıda bulunma:** Proje açık kaynaklıdır. Önerileriniz ve hata bildirimleriniz için *Issue* açabilir veya *Pull Request* gönderebilirsiniz.
+
+---
+
+<p align="center">
+  <img src="docs/Ekran%20Resmi%202026-12-18%2020.09.04.png" width="48" alt="CheXAssist"/>
+  <br/>
+  <sub><b>CheXAssist</b> • <a href="https://github.com/ozdizlekli/akcigerteshis">Aegis-X Model Reposu</a> • Açık kaynaklı klinik karar destek prototipi</sub>
+</p>
