@@ -34,13 +34,12 @@
 
 ---
 
-## 📌 Neden CheXAssist?
+
+## <img src="docs/Ekran%20Resmi%202026-12-18%2020.09.41.png" width="40" align="absmiddle" alt="Neden CheXAssist?"/>Neden CheXAssist?
 
 Acil servislerde ve yoğun radyoloji kuyruklarında en kritik sorun, **hangi görüntüye önce bakılacağıdır**. CheXAssist her yüklenen röntgeni anında analiz eder, olası patolojilere olasılık verir ve vakaları aciliyet sırasına dizer. Böylece doktor, en riskli hastayı listenin tepesinde görür.
 
-<p align="center">
-  <img src="docs/Ekran%20Resmi%202026-12-18%2020.09.41.png" width="56" alt="Süs"/>
-</p>
+
 
 ---
 
@@ -131,13 +130,13 @@ Acil servislerde ve yoğun radyoloji kuyruklarında en kritik sorun, **hangi gö
   </tr>
 </table>
 
-<p align="center">
-  <img src="docs/Ekran%20Resmi%202026-12-18%2020.09.16.png" width="56" alt="Süs"/>
-</p>
+
 
 ---
 
-## 🔁 Nasıl Çalışır?
+
+## <img src="docs/Ekran%20Resmi%202026-12-18%2020.09.41.png" width="40" align="absmiddle" alt="Nasıl Çalışır?"/> Nasıl Çalışır?
+
 
 ```mermaid
 flowchart LR
@@ -170,9 +169,7 @@ Risk seviyesi, modelin **en yüksek olasılık verdiği patolojinin** skoruna g�
 
 Eşikler `src/utils/model.ts` ve `src/supabase/functions/server/index.tsx` içinde tanımlıdır.
 
-<p align="center">
-  <img src="docs/Ekran%20Resmi%202026-12-18%2020.09.12.png" width="56" alt="Süs"/>
-</p>
+
 
 ---
 
@@ -208,9 +205,7 @@ Eşikler `src/utils/model.ts` ve `src/supabase/functions/server/index.tsx` için
 
 Modelin eğitim süreci, kodları ve değerlendirme sonuçları ayrı bir repoda tutulmaktadır: **[akcigerteshis](https://github.com/ozdizlekli/akcigerteshis)**
 
-<p align="center">
-  <img src="docs/Ekran%20Resmi%202026-12-18%2020.10.10.png" width="56" alt="Süs"/>
-</p>
+
 
 ---
 
@@ -339,9 +334,7 @@ KlinikDestekveTriageSistemi/
 
 </details>
 
-<p align="center">
-  <img src="docs/Ekran%20Resmi%202026-12-18%2020.10.20.png" width="56" alt="Süs"/>
-</p>
+
 
 ---
 
