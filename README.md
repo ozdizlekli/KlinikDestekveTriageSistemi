@@ -255,9 +255,6 @@ Tüm uçlar `…/functions/v1/make-server-1a3e0afb` altındadır ve `Authorizati
 | Backend | Supabase Edge Functions (Deno + Hono) |
 | Veri | Supabase Auth, Storage ve KV Store |
 
-<p align="center">
-  <img src="docs/Ekran%20Resmi%202026-12-18%2020.10.15.png" width="56" alt="Süs"/>
-</p>
 
 ---
 
