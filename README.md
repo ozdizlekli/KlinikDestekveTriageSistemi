@@ -1,11 +1,20 @@
 # 🫁 CheXAssist: Klinik Destek ve Triaj Sistemi
 
+[![React](https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Vite](https://img.shields.io/badge/Vite-6-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vitejs.dev/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![TensorFlow.js](https://img.shields.io/badge/TensorFlow.js-4.22-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)](https://www.tensorflow.org/js)
+[![Supabase](https://img.shields.io/badge/Supabase-Edge_Functions-3ECF8E?style=flat-square&logo=supabase&logoColor=white)](https://supabase.com/)
+[![Keras](https://img.shields.io/badge/Keras-DenseNet121-D00000?style=flat-square&logo=keras&logoColor=white)](https://keras.io/)
+[![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+
 Göğüs röntgenlerini tarayıcıda yapay zekâ ile analiz eden, hastaları risk seviyesine göre sıralayan ve nihai kararı doktora bırakan bir klinik karar destek web uygulaması.
 
 <!-- TODO: Banner / kapak görseli ekle (ör. docs/banner.png) -->
 <!-- ![CheXAssist Banner](docs/banner.png) -->
 
-<!-- TODO: Canlı demo linki ve rozetler
+<!-- TODO: Canlı demo linki
 [![Demo](https://img.shields.io/badge/Demo-Online-brightgreen?style=flat-square)](DEMO_LINKI)
 -->
 
@@ -102,18 +111,37 @@ Eşikler `src/utils/model.ts` ve `src/supabase/functions/server/index.tsx` için
 
 ---
 
-## 🧠 Yapay Zekâ Modeli
+## 🧠 Yapay Zekâ Modeli (Aegis-X)
 
-- **Mimari:** DenseNet121 tabanlı çok etiketli (multi-label) sınıflandırıcı
-- **Format:** TensorFlow.js Graph Model (`public/tfjs_model/`, 7 ağırlık dosyası)
-- **Giriş:** `224 × 224 × 3` (RGB), piksel değerleri `/255` ile normalize
-- **Çıkış:** 14 patoloji için olasılık
+- **Mimari:** DenseNet121 tabanlı çok etiketli (multi-label) sınıflandırıcı (`GlobalAveragePooling2D` → `Dropout(0.2)` → `Dense(14, activation='sigmoid')`, başlıkta `14.350` eğitilebilir parametre)
+- **Format:** TensorFlow.js `layers-model` (`public/tfjs_model/`, `model.json` + 7 ağırlık dosyası; `Keras v3.11.3` → `TF.js Converter v4.22.0`)
+- **Giriş:** `224 × 224 × 3` (RGB, `float32`), piksel değerleri min–max (`/255`) ile `[0, 1]` aralığına normalize
+- **Çıkış:** 14 patoloji için bağımsız `sigmoid` olasılığı
 
 **Tespit edilen patolojiler:** Atelectasis, Cardiomegaly, Effusion, Infiltration, Mass, Nodule, Pneumonia, Pneumothorax, Consolidation, Edema, Emphysema, Fibrosis, Pleural Thickening, Hernia
 
-Modelin eğitim süreci, kodları ve değerlendirme sonuçları ayrı bir repoda tutulmaktadır: **[akcigerteshis](https://github.com/ozdizlekli/akcigerteshis)**
+### Veri Seti ve Eğitim Özeti
 
-<!-- TODO: Model başarım metriklerini ekle (ör. ortalama AUC, patoloji bazlı AUC tablosu), eğitim veri setini ve kaynağını belirt -->
+- **Veri seti:** **NIH ChestX-ray14** veri setinden filtrelenmiş **54.999** göğüs röntgeni
+- **Bölünme:** `43.999` eğitim / `5.500` doğrulama / `5.500` test
+- **Sınıf ağırlıkları:** Dengesiz dağılıma karşı ters frekanslı ağırlıklı ikili çapraz entropi ($W_c = \frac{N_{\text{toplam}}}{14 \times N_c}$; ör. *Hernia*: `12.42`, *Infiltration*: `0.43`)
+- **Hiperparametre optimizasyonu (Genetik Algoritma):** 5 nesil (`N = 10` aday, turnuva seçimi $k=3$, uniform crossover $\alpha=0.5$, mutasyon $P_m=0.25$); en iyi aday **`Adam`**, **`lr = 0.01836`**, **`batch = 8`** ile **0.7589** doğrulama AUC değerine ulaştı
+- **Fine-tuning:** DenseNet121 omurgası tamamen açıldı (`unfreeze`), `15` epoch, başlangıç öğrenme oranı $1 \times 10^{-5}$ ve `ReduceLROnPlateau`
+
+### Başarım Metrikleri ve Ablasyon Çalışması
+
+| Model Yapılandırması | Ayar Stratejisi | Sınıf Ağırlığı | Test AUC |
+|---|---|---|---|
+| Baseline DenseNet121 | Manuel / Varsayılan (`Adam`, `lr=1e-3`, `batch=32`) | Kapalı | 0.6120 |
+| DenseNet121 + Weights | Manuel / Varsayılan | Açık | 0.6745 |
+| Aegis-X (Base) | GA Optimizasyonu (`Adam`, `lr=0.01836`, `batch=8`) | Açık | 0.7310 |
+| **Aegis-X (Fine-Tuned)** | **GA + Micro-LR ($1 \times 10^{-5}$)** | **Açık** | **0.7899** |
+
+- **Final Test AUC:** `0.7899` (baseline modele göre **`+0.1779`** artış)
+- **Binary Accuracy:** `%95.12` | **Test Loss:** `0.1678` | **Çıkarım süresi:** `~30 ms / görüntü` (RTX 4060 Ti)
+- **Açıklanabilirlik:** Çalışma kapsamında **Grad-CAM** ısı haritalarıyla *Infiltration* ve *Cardiomegaly* odak bölgeleri incelenmiştir.
+
+Modelin eğitim süreci, kodları ve değerlendirme sonuçları ayrı bir repoda tutulmaktadır: **[akcigerteshis](https://github.com/ozdizlekli/akcigerteshis)**
 
 ---
 
@@ -155,7 +183,7 @@ Tüm uçlar `…/functions/v1/make-server-1a3e0afb` altındadır ve `Authorizati
 | Arayüz | React 18, TypeScript, Vite 6 (SWC) |
 | Stil | Tailwind CSS v4, Radix UI bileşenleri (shadcn/ui yapısı), Lucide ikonları |
 | Grafik | Recharts |
-| Yapay zekâ | TensorFlow.js (`@tensorflow/tfjs`) |
+| Yapay zekâ | TensorFlow.js (`@tensorflow/tfjs`), Keras (`DenseNet121` / Aegis-X) |
 | Backend | Supabase Edge Functions (Deno + Hono) |
 | Veri | Supabase Auth, Storage ve KV Store |
 
