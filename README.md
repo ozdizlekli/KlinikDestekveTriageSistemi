@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/banner.jpg" alt="CheXAssist Banner" width="100%" />
+  <img src="docs/banner.jpeg" alt="CheXAssist Banner" width="100%" />
 </p>
 
 # 🫁 CheXAssist: Klinik Destek ve Triaj Sistemi
