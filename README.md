@@ -12,7 +12,9 @@
 Göğüs röntgenlerini tarayıcıda yapay zekâ ile analiz eden, hastaları risk seviyesine göre sıralayan ve nihai kararı doktora bırakan bir klinik karar destek web uygulaması.
 
 <!-- TODO: Banner / kapak görseli ekle (ör. docs/banner.png) -->
-<!-- ![CheXAssist Banner](docs/banner.png) -->
+<p align="center">
+  <img src="docs/banner.jpeg" alt="CheXAssist Banner" width="100%" />
+</p>
 
 <!-- TODO: Canlı demo linki
 [![Demo](https://img.shields.io/badge/Demo-Online-brightgreen?style=flat-square)](DEMO_LINKI)
