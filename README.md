@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/banner.jpg" alt="CheXAssist Banner" width="100%" />
+</p>
+
 # 🫁 CheXAssist: Klinik Destek ve Triaj Sistemi
 
 [![React](https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
@@ -12,9 +16,7 @@
 Göğüs röntgenlerini tarayıcıda yapay zekâ ile analiz eden, hastaları risk seviyesine göre sıralayan ve nihai kararı doktora bırakan bir klinik karar destek web uygulaması.
 
 <!-- TODO: Banner / kapak görseli ekle (ör. docs/banner.png) -->
-<p align="center">
-  <img src="docs/banner.jpeg" alt="CheXAssist Banner" width="100%" />
-</p>
+
 
 <!-- TODO: Canlı demo linki
 [![Demo](https://img.shields.io/badge/Demo-Online-brightgreen?style=flat-square)](DEMO_LINKI)
