@@ -2,25 +2,31 @@
   <img src="docs/banner.jpeg" alt="CheXAssist Banner" width="100%" />
 </p>
 
-# 🫁 CheXAssist: Klinik Destek ve Triaj Sistemi
+<h1 align="center">🫁 CheXAssist: Klinik Destek ve Triaj Sistemi</h1>
 
-[![React](https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Vite](https://img.shields.io/badge/Vite-6-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vitejs.dev/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-[![TensorFlow.js](https://img.shields.io/badge/TensorFlow.js-4.22-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)](https://www.tensorflow.org/js)
-[![Supabase](https://img.shields.io/badge/Supabase-Edge_Functions-3ECF8E?style=flat-square&logo=supabase&logoColor=white)](https://supabase.com/)
-[![Keras](https://img.shields.io/badge/Keras-DenseNet121-D00000?style=flat-square&logo=keras&logoColor=white)](https://keras.io/)
-[![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+<p align="center">
+  Göğüs röntgenlerini tarayıcıda yapay zekâ ile analiz eden, hastaları risk seviyesine göre sıralayan ve nihai kararı doktora bırakan klinik karar destek web uygulaması.
+</p>
 
-Göğüs röntgenlerini tarayıcıda yapay zekâ ile analiz eden, hastaları risk seviyesine göre sıralayan ve nihai kararı doktora bırakan bir klinik karar destek web uygulaması.
+<p align="center">
+  <img src="https://img.shields.io/badge/React-18-0f172a?style=flat-square&logo=react&logoColor=61DAFB" alt="React 18" />
+  <img src="https://img.shields.io/badge/TypeScript-5-0f172a?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript 5" />
+  <img src="https://img.shields.io/badge/Vite-6-0f172a?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite 6" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-v4-0f172a?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS v4" />
+  <img src="https://img.shields.io/badge/TensorFlow.js-4.22-0f172a?style=flat-square&logo=tensorflow&logoColor=FF6F00" alt="TensorFlow.js 4.22" />
+  <img src="https://img.shields.io/badge/Supabase-Edge_Functions-0f172a?style=flat-square&logo=supabase&logoColor=3ECF8E" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Keras-DenseNet121-0f172a?style=flat-square&logo=keras&logoColor=D00000" alt="Keras DenseNet121" />
+  <img src="https://img.shields.io/badge/Python-3.11-0f172a?style=flat-square&logo=python&logoColor=3776AB" alt="Python 3.11" />
+</p>
 
-<!-- TODO: Banner / kapak görseli ekle (ör. docs/banner.png) -->
-
-
-<!-- TODO: Canlı demo linki
-[![Demo](https://img.shields.io/badge/Demo-Online-brightgreen?style=flat-square)](DEMO_LINKI)
--->
+<p align="center">
+  <a href="#-özellikler">Özellikler</a> •
+  <a href="#️-ekranlar">Ekranlar</a> •
+  <a href="#-nasıl-çalışır">Nasıl Çalışır</a> •
+  <a href="#-yapay-zekâ-modeli-aegis-x">Model (Aegis-X)</a> •
+  <a href="#️-mimari">Mimari</a> •
+  <a href="#-kurulum-ve-çalıştırma">Kurulum</a>
+</p>
 
 > ⚠️ **Yasal uyarı:** CheXAssist bir **karar destek aracıdır**, tanı koymaz. Üretilen risk seviyeleri klinik olarak doğrulanmamıştır ve doktorun değerlendirmesinin yerine geçmez. Gerçek hasta verisiyle kullanılmamalıdır.
 
@@ -44,39 +50,82 @@ Acil servislerde ve yoğun radyoloji kuyruklarında en kritik sorun, **hangi gö
 | 🔐 | **Kimlik doğrulama** | Supabase Auth ile doktor kaydı ve girişi; tüm API uçları token ile korunur. |
 | 🗂️ | **Güvenli depolama** | Röntgenler özel (private) bir bucket'ta tutulur, görüntülere süreli imzalı bağlantıyla erişilir. |
 
+---
+
 ### 🖥️ Ekranlar
 
-| Giriş | Kayıt ol |
-|:---:|:---:|
-| <img src="docs/screenshots/01-giris.png" width="460"/> | <img src="docs/screenshots/02-kayit.png" width="460"/> |
-| Doktorlar e-posta ve şifreyle giriş yapar. | Yeni doktor hesabı ad, e-posta ve şifreyle açılır. |
+> Tüm ekran görüntüleri örnek (test) verilerle alınmıştır. Büyütmek için görsellere tıklayabilirsiniz.
 
-| Triaj panosu | Triaj filtreleri |
-|:---:|:---:|
-| <img src="docs/screenshots/03-triaj-panosu.png" width="460"/> | <img src="docs/screenshots/04-triaj-incelendi.png" width="460"/> |
-| Toplam, bekleyen, yüksek riskli ve incelenen vaka sayıları; vakalar risk sırasıyla listelenir. | Tümü / Bekleyen / İncelendi filtreleri. Analizi yapılamayan vakalar “Bilinmiyor” olarak işaretlenir. |
-
-| Hasta yönetimi | Hasta arama |
-|:---:|:---:|
-| <img src="docs/screenshots/05-hasta-yonetimi.png" width="460"/> | <img src="docs/screenshots/06-hasta-arama.png" width="460"/> |
-| Kayıtlı hastalar kartlar hâlinde listelenir. | Hastalar ad veya TC kimlik ile aranır. |
-
-| Yeni hasta oluşturma | Hasta detayı |
-|:---:|:---:|
-| <img src="docs/screenshots/07-yeni-hasta.png" width="460"/> | <img src="docs/screenshots/08-hasta-detay.png" width="460"/> |
-| Ad, TC kimlik, yaş, cinsiyet ve not girilerek hasta kaydı açılır. | Hasta bilgileri, röntgen yükleme alanı ve hastanın vaka geçmişi. |
-
-| Analiz sürerken | Vaka listesi |
-|:---:|:---:|
-| <img src="docs/screenshots/09-analiz-suruyor.png" width="460"/> | <img src="docs/screenshots/10-vaka-listesi.png" width="460"/> |
-| Röntgen yüklenir yüklenmez model tarayıcıda çalışır. | Her vakada risk rozeti, en yüksek skorlu patoloji ve durum görünür. |
-
-| Doktor karar arayüzü | Nihai karar |
-|:---:|:---:|
-| <img src="docs/screenshots/11-vaka-inceleme.png" width="460"/> | <img src="docs/screenshots/12-doktor-karari.png" width="460"/> |
-| Röntgen, risk seviyesi ve patoloji olasılıkları yan yana gösterilir. | Doktor notunu yazar ve kararı seçer: Patoloji tespit edildi, Normal veya Şüpheli. |
-
-> Ekran görüntüleri örnek (test) verilerle alınmıştır.
+<table>
+  <tr>
+    <td align="center" width="33%" valign="top">
+      <b>1. Giriş</b><br/>
+      <a href="docs/screenshots/01-giris.png"><img src="docs/screenshots/01-giris.png" width="250" alt="Giriş ekranı"/></a><br/>
+      <sub>Doktor e-posta ve şifre girişi</sub>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <b>2. Kayıt Ol</b><br/>
+      <a href="docs/screenshots/02-kayit.png"><img src="docs/screenshots/02-kayit.png" width="250" alt="Kayıt ekranı"/></a><br/>
+      <sub>Ad, e-posta ve şifreyle hesap açma</sub>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <b>3. Triaj Panosu</b><br/>
+      <a href="docs/screenshots/03-triaj-panosu.png"><img src="docs/screenshots/03-triaj-panosu.png" width="250" alt="Triaj panosu"/></a><br/>
+      <sub>Sayaçlar ve risk sırasına göre vaka listesi</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%" valign="top">
+      <b>4. Triaj Filtreleri</b><br/>
+      <a href="docs/screenshots/04-triaj-incelendi.png"><img src="docs/screenshots/04-triaj-incelendi.png" width="250" alt="Triaj filtreleri"/></a><br/>
+      <sub>Tümü / Bekleyen / İncelendi ve “Bilinmiyor”</sub>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <b>5. Hasta Yönetimi</b><br/>
+      <a href="docs/screenshots/05-hasta-yonetimi.png"><img src="docs/screenshots/05-hasta-yonetimi.png" width="250" alt="Hasta yönetimi"/></a><br/>
+      <sub>Kayıtlı hastaların kart görünümü</sub>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <b>6. Hasta Arama</b><br/>
+      <a href="docs/screenshots/06-hasta-arama.png"><img src="docs/screenshots/06-hasta-arama.png" width="250" alt="Hasta arama"/></a><br/>
+      <sub>Ad veya TC kimlik ile hızlı filtreleme</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%" valign="top">
+      <b>7. Yeni Hasta</b><br/>
+      <a href="docs/screenshots/07-yeni-hasta.png"><img src="docs/screenshots/07-yeni-hasta.png" width="250" alt="Yeni hasta oluşturma"/></a><br/>
+      <sub>Ad, TC, yaş, cinsiyet ve not kaydı</sub>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <b>8. Hasta Detayı</b><br/>
+      <a href="docs/screenshots/08-hasta-detay.png"><img src="docs/screenshots/08-hasta-detay.png" width="250" alt="Hasta detayı"/></a><br/>
+      <sub>Bilgiler, röntgen yükleme ve vaka geçmişi</sub>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <b>9. Analiz Sürerken</b><br/>
+      <a href="docs/screenshots/09-analiz-suruyor.png"><img src="docs/screenshots/09-analiz-suruyor.png" width="250" alt="Analiz sürerken"/></a><br/>
+      <sub>Tarayıcıda anlık TensorFlow.js çıkarımı</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%" valign="top">
+      <b>10. Vaka Listesi</b><br/>
+      <a href="docs/screenshots/10-vaka-listesi.png"><img src="docs/screenshots/10-vaka-listesi.png" width="250" alt="Vaka listesi"/></a><br/>
+      <sub>Risk rozeti, en yüksek patoloji ve durum</sub>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <b>11. Karar Arayüzü</b><br/>
+      <a href="docs/screenshots/11-vaka-inceleme.png"><img src="docs/screenshots/11-vaka-inceleme.png" width="250" alt="Doktor karar arayüzü"/></a><br/>
+      <sub>Röntgen, risk ve 14 patoloji olasılığı</sub>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <b>12. Nihai Karar</b><br/>
+      <a href="docs/screenshots/12-doktor-karari.png"><img src="docs/screenshots/12-doktor-karari.png" width="250" alt="Nihai karar"/></a><br/>
+      <sub>Doktor notu ve Patoloji / Normal / Şüpheli</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -93,7 +142,7 @@ flowchart LR
     G --> H[Doktor inceler,<br/>nihai kararı verir]
 ```
 
-1. Doktor röntgeni yükler. Görüntü tarayıcıda 224×224 boyutuna getirilir ve piksel değerleri 0–1 aralığına normalize edilir.
+1. Doktor röntgeni yükler. Görüntü tarayıcıda `224×224` boyutuna getirilir ve piksel değerleri `0–1` aralığına normalize edilir.
 2. Model 14 patoloji için olasılık üretir, sonuçlar yüksekten düşüğe sıralanır.
 3. Röntgen ve analiz sonucu sunucuya gönderilir, sunucu risk seviyesini belirleyip vakayı kaydeder.
 4. Triaj panosu vakaları risk sırasına dizer, doktor vakayı açıp kararını kaydeder (`pending` → `reviewed`).
@@ -106,9 +155,9 @@ Risk seviyesi, modelin **en yüksek olasılık verdiği patolojinin** skoruna g�
 
 | En yüksek skor | Risk seviyesi |
 |---|---|
-| > 0.70 | 🔴 Yüksek |
-| > 0.40 | 🟠 Orta |
-| ≤ 0.40 | 🟢 Düşük |
+| `> 0.70` | 🔴 Yüksek |
+| `> 0.40` | 🟠 Orta |
+| `≤ 0.40` | 🟢 Düşük |
 | Analiz yapılamadıysa | ⚪ Bilinmiyor |
 
 Eşikler `src/utils/model.ts` ve `src/supabase/functions/server/index.tsx` içinde tanımlıdır.
@@ -163,7 +212,9 @@ Modelin eğitim süreci, kodları ve değerlendirme sonuçları ayrı bir repoda
                                          └──────────────────────────────────┘
 ```
 
-### API Uçları
+<details>
+<summary><b>📡 API Uçlarını Göster (8 uç)</b></summary>
+<br/>
 
 Tüm uçlar `…/functions/v1/make-server-1a3e0afb` altındadır ve `Authorization: Bearer <token>` ister (kayıt ucu hariç).
 
@@ -177,6 +228,8 @@ Tüm uçlar `…/functions/v1/make-server-1a3e0afb` altındadır ve `Authorizati
 | `GET` | `/cases?status=` | Vakaları triaj sırasıyla listeler |
 | `GET` | `/cases/:id` | Tek vakayı getirir |
 | `PATCH` | `/cases/:id/decision` | Doktorun nihai kararını ve notunu kaydeder |
+
+</details>
 
 ---
 
@@ -240,8 +293,15 @@ Modelin girişi `224×224×3`, çıkışı 14 olasılık olmalı ve etiket sıra
 
 ## 📁 Proje Yapısı
 
-```
+<details>
+<summary><b>Klasör ağacını göster</b></summary>
+<br/>
+
+```text
 KlinikDestekveTriageSistemi/
+├── docs/
+│   ├── banner.jpeg               # Kapak görseli
+│   └── screenshots/              # 12 ekran görüntüsü
 ├── public/tfjs_model/            # TensorFlow.js model (model.json + ağırlıklar)
 ├── src/
 │   ├── App.tsx                   # Ana yapı ve ekranlar arası geçiş
@@ -260,6 +320,8 @@ KlinikDestekveTriageSistemi/
 ├── index.html
 └── vite.config.ts
 ```
+
+</details>
 
 ---
 
@@ -284,10 +346,13 @@ Bu proje bir prototiptir. Bilinen sınırlar:
 
 ---
 
-## 🔗 İlgili Projeler
+## 🔗 İlgili Projeler ve Katkıda Bulunma
 
-- 🧠 **Model eğitimi:** [akcigerteshis](https://github.com/ozdizlekli/akcigerteshis)
+- 🧠 **Model eğitimi (Aegis-X):** [akcigerteshis](https://github.com/ozdizlekli/akcigerteshis)
+- 🤝 **Katkıda bulunma:** Proje açık kaynaklıdır. Önerileriniz ve hata bildirimleriniz için *Issue* açabilir veya *Pull Request* gönderebilirsiniz.
 
-## 🤝 Katkıda Bulunma
+---
 
-Proje açık kaynaklıdır. Önerileriniz ve hata bildirimleriniz için *Issue* açabilir veya *Pull Request* gönderebilirsiniz.
+<p align="center">
+  <sub>CheXAssist • Yapay Zekâ Destekli Klinik Karar ve Triaj Sistemi • <a href="https://github.com/ozdizlekli/KlinikDestekveTriageSistemi">GitHub</a></sub>
+</p>
