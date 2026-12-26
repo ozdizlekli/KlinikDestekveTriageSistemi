@@ -18,6 +18,9 @@ Göğüs röntgenlerini tarayıcıda yapay zekâ ile analiz eden, hastaları ris
 > ⚠️ **Yasal uyarı:** CheXAssist bir **karar destek aracıdır**, tanı koymaz. Üretilen risk seviyeleri klinik olarak doğrulanmamıştır ve doktorun değerlendirmesinin yerine geçmez. Gerçek hasta verisiyle kullanılmamalıdır.
 
 ---
+<p align="center">
+  <img src="docs/demo.gif" alt="CheXAssist demo: röntgen yükleme, analiz, triaj ve doktor kararı" width="85%"/>
+</p>
 
 ## 📌 Neden CheXAssist?
 
